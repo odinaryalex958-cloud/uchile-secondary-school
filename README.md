@@ -9,6 +9,7 @@ Fungua tovuti moja kwa moja hapa:
 ## 📁 Mafaili ya Mradi
 * **`index.html`** – Ukurasa mkuu wa tovuti.
 * **`Uchile_School_Website_Project_Complete-v2.xlsx`** – Mpangilio na taarifa za mradi.
+* [Uchile_School_Website_Project_Complete-v2.xlsx](https://github.com/odinaryalex958-cloud/uchile-secondary-school/raw/main/Uchile_School_Website_Project_Complete-v2.xlsx) – Pakua mpangilio wa mradi na Gantt Chart.
 
 ## 🛠️ Teknolojia Zilizotumika
 * HTML5, CSS3 & JavaScript
