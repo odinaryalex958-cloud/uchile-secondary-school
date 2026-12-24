@@ -27,6 +27,29 @@
       line-height: 1.6;
       overflow-x: hidden;
     }
+    .slideshow-container {
+  position: relative;
+  max-width: 100%;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 20px auto;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
 
     .wrap {
       max-width: 1100px;
@@ -615,6 +638,12 @@
       <h1>SHULE YA SEKONDARI UCHILE</h1>
       <p>Elimu kwa Maendeleo ya Baadaye • Namba ya Kituo cha NECTA: S3560</p>
     </div>
+    <div class="slideshow-container">
+  <img src="chile.jpg" class="slide active" alt="Shule ya Sekondari Uchile 1">
+  <img src="chl.jpg" class="slide" alt="Shule ya Sekondari Uchile 2">
+  <img src="uch.jpg" class="slide" alt="Shule ya Sekondari Uchile 3">
+  <img src="uchile.jpg" class="slide" alt="Shule ya Sekondari Uchile 4">
+</div>
 
     <!-- MOBILE MENU TOGGLE -->
     <div id="menu-toggle-wrap" style="text-align: center; margin-top: 10px;">
@@ -1461,11 +1490,15 @@
 
     document.addEventListener('DOMContentLoaded', loadForms);
   </script>
+ <script>
+  const slides = document.querySelectorAll('.slideshow-container .slide');
+  let currentIndex = 0;
+
+  setInterval(() => {
+    slides[currentIndex].classList.remove('active');
+    currentIndex = (currentIndex + 1) % slides.length;
+    slides[currentIndex].classList.add('active');
+  }, 2000);
+</script> 
 </body>
 </html>
-'''
-
-with open("index-v4.html", "w", encoding="utf-8") as f:
-    f.write(html_content)
-
-print("Faili limehifadhiwa: index-v4.html")
